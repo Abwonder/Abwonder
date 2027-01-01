@@ -2,11 +2,13 @@
 
 ![Abioye Oyatoye — Security Engineer in AppSec, Web & API Pentesting, and DevSecOps](assets/security-banner.svg)
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abioye-o/) [![Security Writeups](https://img.shields.io/badge/Security%20Writeups-563FA5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abwonder/security-writeups) [![Reclear](https://img.shields.io/badge/Reclear-00665E?style=for-the-badge)](https://reclear.io/)
+[![Website](https://img.shields.io/badge/Website-1C2A63?style=for-the-badge)](https://abwonder.github.io/Abioye-DevSecOps-Projects/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/abioye-o/) [![Security Writeups](https://img.shields.io/badge/Security%20Writeups-563FA5?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Abwonder/security-writeups) [![Reclear](https://img.shields.io/badge/Reclear-00665E?style=for-the-badge)](https://reclear.io/)
 
 I test web applications and APIs, reproduce attack paths, and work with engineering teams on fixes they can verify. My DevSecOps work covers cloud hardening, monitoring, and security automation.
 
-**Start here:** [Featured projects](#featured-projects) · [Languages](#languages) · [Security tools](#security-tools) · [Infrastructure](#technologies--infrastructure) · [GitHub statistics](#github-statistics)
+**[Visit my website](https://abwonder.github.io/Abioye-DevSecOps-Projects/)** for my writeups, a sample security report, my experience and free Linux lessons.
+
+**On this page:** [Featured projects](#featured-projects) · [Languages](#languages) · [Security tools](#security-tools) · [Infrastructure](#technologies--infrastructure) · [GitHub statistics](#github-statistics)
 
 <a id="featured-projects"></a>
 
@@ -16,7 +18,7 @@ I test web applications and APIs, reproduce attack paths, and work with engineer
 | :--- | :--- | :--- |
 | [Security Writeups](https://github.com/Abwonder/security-writeups) | A React, Node.js, and Supabase attack chain and an AES-CBC padding oracle walkthrough. | AppSec research |
 | [API Pentest Lab Setup](https://github.com/Abwonder/APIsec_pentest_labsetup) | Bash scripts that set up a Kali lab with tools for endpoint discovery, API requests, and JWT testing. | API security |
-| [DevSecOps Portfolio](https://github.com/Abwonder/Abioye-DevSecOps-Projects) | A web cache poisoning lab using Vagrant, Nginx, Varnish, and HAProxy. | Web security lab |
+| [DevSecOps Portfolio](https://github.com/Abwonder/Abioye-DevSecOps-Projects) | A web cache poisoning lab using Vagrant, Nginx, Varnish, and HAProxy, plus Linux lessons for security beginners. | Web security lab |
 | [Docs as Code Lab](https://github.com/Abwonder/docs-as-code-lab) | A fictional incident intake API with runnable examples, contract tests, and GitHub Actions deployment. | CI/CD & developer tooling |
 
 ## 🔎 Work in Practice
